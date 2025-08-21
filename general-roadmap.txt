@@ -1,0 +1,42 @@
+
+                                          General Roadmap:
+
+-before you can get the idea behind the project and the amazing power  that eBPF offers , you have to at least get your hands dirty with linux and operating systems in general .
+
+- if you are a computer engineer still using windows as ur main os , maybe this is the right time for a major switch to "dual boot linux windows" at least.
+
+-get your hands dirty with linux kernel, what it is , what does it control , and how does it interact with user space 
+
+- dig deeper into linux internals and get comfy with  the terminal as much as you can , a bit of scripting  (bash maybe) would do u wonders.
+
+-it doesnt matter which linux  distro you are using , the core concepts are the same.
+
+-try working on your coding skills as well , you would need to code in eBPF style ,thats a restricted form of C language , so if you have any gaps in your c coding try to cover it beforehand. 
+
+-basic knowledge of networking would do , but i highly recommend investing in this area, every software engineer must have a solid networking background (know these well , tcp/ip , udp , sockets , ports , dns ,ARP, 3 way handshakes , routing , NAT ,ip tables, linux  networking commands ...etc)
+
+-a smol security backgrouund is useful but not mandatory. we will be working on confinement u have to know what u are defending against (learn : process privileges , POLP, seccopm , apparmor, SElinux, LSM , some common atatck surfaces ..etc)
+
+
+-a nice background on containers is a need, basically u would need to know how linux containers are made on a low level (namespaces and cgroups) and then choose a container like docker and just get ur hands dirty with it (build container,run them , inspect, trace ...etc)
+
+-now , the heart of our project , eBPF, the extended bekerly packet filter , you dont have to be amazing with ebpf for u to make the project work , but try to use the available  resources to get as much knowledge as u can abt ebpf , you would feel amazed , just like i did. 
+
+-additional stuff : tools u will be using alot are clang ,llvm , make ,gdb, bcc , bpftool ,bpftrace , docker ,git/github ...etc
+
+-use ebpf slack whenever u need an external help , it worked for me .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,18 @@
+
+                                Brief networking roadmap :
+                                
+-start with the OSI model , thats the core concept behind the modern networking
+
+https://www.youtube.com/watch?v=eKHCH6rw0As
+
+-then go straight to ben eater networking tut : 
+
+https://www.youtube.com/watch?v=XaGXPObx2Gs&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW
+
+-then some linux networking stuff and configs:
+
+https://www.youtube.com/watch?v=Yr6qI6v1QCY
+
+-for network protocols , u can make use of some ccna vids from the playlist:
+
+https://www.youtube.com/watch?v=H8W9oMNSuwo&list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ

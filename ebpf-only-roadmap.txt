@@ -1,0 +1,51 @@
+                                       
+                                       eBPF roadmap:
+                                       
+-first , go straight watch this documentary and thank me later! 
+
+ https://www.youtube.com/watch?v=Wb_vD3XZYOA
+ 
+ 
+-now i think u have the motivation it takes to learn ebpf, for a starter , go straight to LIZ rice books , they are in the resources folder , start with "what is ebpf" because it's  shorter , it was meant to be a report , if u feel bored just jump into  "learning ebpf"                                    
+
+-the exact steps u have to follow are well explained in liz rice books , she starts form simple hello world programs to much powerful control over the ekrnel using ebpf , so follow her logic , but u wouldnt need everything in the book , especially if u are only gonna use c or python for example .
+
+-i recommend u test the codes ur self and try manipulating them dont just skim throught the book , try everything urself u will get alot of insights .
+
+
+-if you dont enjoy reading much , i recomemnd u mix between reading the book and watcing some visual content on ebpf 
+
+-liz rice has a visual content on ebpf but for me the book was better made .
+
+https://www.youtube.com/watch?v=TJgxjVTZtfw
+
+-i enjoy and learn alot from brendan greegg as well , amke sure u read/watch anything he does:
+
+https://www.youtube.com/watch?v=_5Z2AU7QTH4&t=345s
+
+-mainly watch anything made by isovalent group of engineers.
+
+-some useful ebpf tuts: 
+
+--Kernelless Kernel Programming (eBPF) - Computerphile
+https://www.youtube.com/watch?v=J_EehoXLbIU&t=52s
+
+--Infrastructure 2017 - Alfonso Acosta - High-performance Linux monitoring with eBPF
+
+https://www.youtube.com/watch?v=k4jqTLtdrxQ&t=296s
+
+
+.... and many others just type ebpf  and watch what u think u need.
+
+
+-also official bpf docs are well made , try to reference to them whenever u are stuck.
+
+-dont hesitate to use ebpf slack when are in need , the are very generous with knowledge:
+
+https://app.slack.com/client/T1MATJ4SZ
+
+
+
+-now for container security , i have uploaded another book from liz rice it is amazing , i recommend u check it out , but do this in parallel with some  visual content on what are containers , and the difference between vms and containers , namespaces and cgroups , docker containers tut..
+
+
